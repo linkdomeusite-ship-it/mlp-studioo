@@ -1,7 +1,7 @@
 # MLP Studio · site oficial (versão 10)
 
 Landing page da **MLP Studio**, que cria sites e landing pages sob medida e atende online, em qualquer cidade.
-Contato do site: WhatsApp (12) 99229-4740 · Instagram @mlp.studioo.
+Contato do site: WhatsApp (12) 99229-4740 · Instagram @mlp.studioo · e-mail mlp.studiooficial@gmail.com.
 
 A versão 9 foi refeita do zero, com uma direção visual diferente da versão 8. Ela manteve as informações sobre a Mariana e a foto aprovada, e a formação foi atualizada para **Técnico em Informática concluído no Senac São José dos Campos**.
 
