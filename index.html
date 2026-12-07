@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="only light">
+  <title>MLP Studio | Criação de sites e landing pages sob medida</title>
+  <meta name="description" content="Sites e landing pages feitos do zero pela MLP Studio, com a identidade do seu negócio, pensados para o celular e ligados ao WhatsApp. Atendimento online para todo o Brasil.">
+  <meta name="theme-color" content="#F5F2EC">
+  <meta name="author" content="MLP Studio">
+
+  <!-- Compartilhamento (WhatsApp, Instagram, Facebook). Depois de publicar, troque os caminhos pelo endereço completo (veja o README). -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="MLP Studio">
+  <meta property="og:title" content="MLP Studio | Sites e landing pages sob medida">
+  <meta property="og:description" content="Sites feitos do zero, com a identidade do seu negócio, pensados para o celular e ligados ao WhatsApp. Atendimento online para todo o Brasil.">
+  <meta property="og:image" content="assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MLP Studio: sites e landing pages sob medida, com capturas de sites entregues">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="assets/site.webmanifest">
+
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "MLP Studio",
+    "description": "Criação de sites e landing pages sob medida, com atendimento online.",
+    "telephone": "+55-12-99229-4740",
+    "areaServed": { "@type": "Country", "name": "Brasil" },
+    "sameAs": ["https://www.instagram.com/mlp.studioo/"],
+    "founder": {
+      "@type": "Person",
+      "name": "Mariana",
+      "jobTitle": "Criadora da MLP Studio",
+      "alumniOf": { "@type": "EducationalOrganization", "name": "Senac São José dos Campos" }
+    },
+    "knowsAbout": ["Criação de sites", "Landing pages", "HTML", "CSS", "JavaScript", "GitHub Pages"]
+  }
+  </script>
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Ícones (Bootstrap Icons, licença MIT) e desenhos usados em todo o site -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-whatsapp" viewBox="0 0 16 16"><path fill="currentColor" d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/></symbol>
+    <symbol id="i-seta" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M4.5 11.5l7-7M5.5 4.5h6v6"/></symbol>
+    <symbol id="i-direita" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M3 8h10M9 4l4 4-4 4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3.5 8.5l3 3 6-7"/></symbol>
+  </svg>
+
+  <header class="topo" id="topo">
+    <nav class="navbar navbar-expand-lg topo__nav caixa" aria-label="Principal">
+      <a class="marca" href="#inicio" aria-label="MLP Studio, voltar ao início">
+        <span class="marca__sel" aria-hidden="true">mlp</span><span class="marca__studio" aria-hidden="true">studio</span>
+      </a>
+      <button class="topo__menu" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+        <span></span><span></span>
+      </button>
+      <div class="collapse navbar-collapse topo__painel" id="menu">
+        <ul class="topo__links">
+          <li><a href="#trabalhos">Trabalhos</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#processo">Processo</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#duvidas">Dúvidas</a></li>
+        </ul>
+        <a class="botao botao--tinta botao--p" href="#orcamento"><span class="rola"><span>Pedir orçamento</span></span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero com-guias" id="inicio" aria-labelledby="hero-titulo">
+      <div class="caixa hero__grade">
+        <div class="hero__conteudo">
+          <p class="rotulo"><span class="rotulo__ponto" aria-hidden="true"></span>MLP Studio · criação de sites</p>
+          <h1 class="hero__titulo" id="hero-titulo">
+            Sites e landing pages <span class="selecao">sob medida<span class="selecao__alcas" aria-hidden="true"></span></span>
+            <span class="tom">para o seu negócio.</span>
+          </h1>
+          <p class="hero__texto">Eu desenho e programo cada site do zero, com as cores, as fotos e o jeito de atender do seu negócio. Pensado primeiro para o celular e com o WhatsApp a um toque. Atendo online, em qualquer cidade.</p>
+
+          <form class="busca" id="busca" data-brilho aria-label="Pedir orçamento rápido pelo WhatsApp">
+            <div class="busca__campo">
+              <label for="busca-servico">Serviço</label>
+              <select id="busca-servico" name="servico">
+                <option value="">Selecione</option>
+                <option>Landing page</option>
+                <option>Site institucional</option>
+                <option>Ajustes em um site que já tenho</option>
+                <option>Ainda não sei</option>
+              </select>
+            </div>
+            <div class="busca__campo">
+              <label for="busca-segmento">Segmento</label>
+              <select id="busca-segmento" name="segmento">
+                <option value="">Selecione</option>
+                <option>Beleza e estética</option>
+                <option>Gastronomia e eventos</option>
+                <option>Lazer e hospedagem</option>
+                <option>Imóveis e construção</option>
+                <option>Serviços e consultoria</option>
+                <option>Outro</option>
+              </select>
+            </div>
+            <div class="busca__campo">
+              <label for="busca-cidade">Cidade</label>
+              <input id="busca-cidade" name="cidade" type="text" placeholder="Sua cidade" autocomplete="address-level2">
+            </div>
+            <button class="busca__botao" type="submit">
+              <svg width="18" height="18" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+              <span class="rola"><span>Pedir orçamento</span></span>
+            </button>
+          </form>
+          <p class="busca__nota">Abre o WhatsApp com a mensagem pronta. Nada fica salvo no site.</p>
+
+          <div class="clientes">
+            <p class="rotulo rotulo--suave">Sites entregues</p>
+            <ul class="clientes__lista">
+              <li><a href="#projeto-sol"><img src="imagens/clientes/sol-icone.webp" width="128" height="128" alt="">Sol Produções Aéreas</a></li>
+              <li><a href="#projeto-chacara"><img src="imagens/clientes/chacara-icone.webp" width="128" height="128" alt="">Chácara do Correia</a></li>
+              <li><a href="#projeto-pietra"><img src="imagens/clientes/pietra-icone.webp" width="128" height="128" alt="">Pietra Garcia Studio</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Constelação: os três trabalhos flutuando (os atalhos acessíveis são as pílulas de "Sites entregues") -->
+        <div class="hero__visual" aria-hidden="true">
+          <div class="medida"><span>390 px</span></div>
+          <a class="flutua flutua--e" href="#projeto-chacara" tabindex="-1">
+            <span class="flutua__img"><img src="imagens/trabalhos/chacara-celular-capa.webp" width="480" height="1038" alt=""></span>
+            <span class="flutua__nome">Chácara do Correia</span>
+            <span class="flutua__meta">Lazer e eventos</span>
+          </a>
+          <a class="flutua flutua--d" href="#projeto-pietra" tabindex="-1">
+            <span class="flutua__img"><img src="imagens/trabalhos/pietra-celular-capa.webp" width="480" height="1038" alt=""></span>
+            <span class="flutua__nome">Pietra Garcia Studio</span>
+            <span class="flutua__meta">Beleza · cílios</span>
+          </a>
+          <a class="flutua flutua--c" href="#projeto-sol" tabindex="-1">
+            <span class="flutua__img"><img src="imagens/trabalhos/sol-celular-capa.webp" width="480" height="1038" alt="" fetchpriority="high"></span>
+            <span class="flutua__nome">Sol Produções Aéreas</span>
+            <span class="flutua__meta">Drone e audiovisual</span>
+          </a>
+          <p class="hero__legenda">Capturas reais dos sites entregues, no celular</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TRABALHOS (vitrine fixa) ============ -->
+    <section class="trabalhos" id="trabalhos" aria-labelledby="trabalhos-titulo">
+      <div class="caixa trabalhos__cabeca">
+        <p class="rotulo">Trabalhos · 2026</p>
+        <h2 class="titulo" id="trabalhos-titulo">Três negócios, três identidades. <span class="tom">Nenhum modelo pronto.</span></h2>
+        <p class="trabalhos__intro">Role a página para ver cada site por dentro. Para abrir no celular, toque em “Abrir o site” ou aponte a câmera para o QR code.</p>
+      </div>
+
+      <div class="vitrine" id="vitrine">
+        <div class="caixa vitrine__grade">
+          <div class="vitrine__textos">
+
+            <article class="projeto tema-sol" id="projeto-sol" data-projeto="sol" aria-labelledby="nome-sol">
+              <p class="rotulo">01 / 03 · Drone e audiovisual</p>
+              <h3 class="projeto__nome" id="nome-sol">Sol Produções Aéreas</h3>
+              <p class="projeto__local">Santos, São Paulo, São José dos Campos e Itariri</p>
+              <p class="projeto__texto">Landing page para uma produtora de imagens aéreas com drone. O site apresenta os serviços para imóveis, obras e inspeções de fachada, mostra os voos em galeria e transforma o pedido de orçamento em uma mensagem pronta no WhatsApp.</p>
+              <ul class="projeto__itens">
+                <li>Busca por serviço e cidade no topo da página</li>
+                <li>Galeria de fotos com ampliação</li>
+                <li>Mapa das regiões atendidas</li>
+                <li>Formulário que monta a mensagem no WhatsApp</li>
+              </ul>
+              <dl class="ficha">
+                <div><dt>Paleta</dt><dd><span class="cores"><i style="--c:#0a0908"></i><i style="--c:#fed34b"></i><i style="--c:#ff9a50"></i><i style="--c:#f3ede2"></i></span></dd></div>
+                <div><dt>Tipografia</dt><dd>Italiana + Jost</dd></div>
+                <div><dt>Entrega</dt><dd>Versão 2 · dez. 2026</dd></div>
+              </dl>
+              <div class="projeto__acoes">
+                <a class="botao botao--tema" href="https://linkdomeusite-ship-it.github.io/sol-producoes-aereas/" target="_blank" rel="noopener"><span class="rola"><span>Abrir o site</span></span><svg width="14" height="14" aria-hidden="true"><use href="#i-seta"/></svg></a>
+                <div class="qr">
+                  <img src="imagens/trabalhos/qr-sol.svg" width="76" height="76" alt="QR code que abre o site da Sol Produções Aéreas" loading="lazy">
+                  <p>Aponte a câmera do celular<br><span>linkdomeusite-ship-it.github.io/<wbr>sol-producoes-aereas</span></p>
+                </div>
+              </div>
+              <figure class="projeto__midia">
+                <div class="navegador"><div class="navegador__barra"><i></i><i></i><i></i></div><img src="imagens/trabalhos/sol-capa.webp" width="960" height="600" alt="Página inicial do site da Sol Produções Aéreas no computador" loading="lazy"></div>
+                <div class="celular celular--mini"><div class="celular__tela"><img src="imagens/trabalhos/sol-celular-capa.webp" width="480" height="1038" alt="Página inicial do site da Sol Produções Aéreas no celular" loading="lazy"></div></div>
+              </figure>
+            </article>
+
+            <article class="projeto tema-chacara" id="projeto-chacara" data-projeto="chacara" aria-labelledby="nome-chacara">
+              <p class="rotulo">02 / 03 · Lazer e eventos</p>
+              <h3 class="projeto__nome" id="nome-chacara">Chácara do Correia</h3>
+              <p class="projeto__local">Bairro Olaria · Estrada do Jaguari</p>
+              <p class="projeto__texto">Landing page para o aluguel de uma chácara. Mostra a casa, o rancho, a piscina e o campinho com fotos e vídeos reais do espaço, responde as dúvidas mais comuns e leva a consulta de disponibilidade direto para o WhatsApp.</p>
+              <ul class="projeto__itens">
+                <li>Galeria com fotos reais e ampliação</li>
+                <li>Vídeos do espaço</li>
+                <li>Informações úteis e mapa de como chegar</li>
+                <li>Nova seção do campinho, entregue depois</li>
+              </ul>
+              <dl class="ficha">
+                <div><dt>Paleta</dt><dd><span class="cores"><i style="--c:#075666"></i><i style="--c:#007f94"></i><i style="--c:#e9dcc7"></i><i style="--c:#faf4e8"></i></span></dd></div>
+                <div><dt>Tipografia</dt><dd>Serifada clássica + sem serifa</dd></div>
+                <div><dt>Entrega</dt><dd>Nov. 2026 · com o campinho</dd></div>
+              </dl>
+              <div class="projeto__acoes">
+                <a class="botao botao--tema" href="https://linkdomeusite-ship-it.github.io/chacara-do-correia/" target="_blank" rel="noopener"><span class="rola"><span>Abrir o site</span></span><svg width="14" height="14" aria-hidden="true"><use href="#i-seta"/></svg></a>
+                <div class="qr">
+                  <img src="imagens/trabalhos/qr-chacara.svg" width="76" height="76" alt="QR code que abre o site da Chácara do Correia" loading="lazy">
+                  <p>Aponte a câmera do celular<br><span>linkdomeusite-ship-it.github.io/<wbr>chacara-do-correia</span></p>
+                </div>
+              </div>
+              <figure class="projeto__midia">
+                <div class="navegador"><div class="navegador__barra"><i></i><i></i><i></i></div><img src="imagens/trabalhos/chacara-capa.webp" width="960" height="600" alt="Página inicial do site da Chácara do Correia no computador" loading="lazy"></div>
+                <div class="celular celular--mini"><div class="celular__tela"><img src="imagens/trabalhos/chacara-celular-capa.webp" width="480" height="1038" alt="Página inicial do site da Chácara do Correia no celular" loading="lazy"></div></div>
+              </figure>
+            </article>
+
+            <article class="projeto tema-pietra" id="projeto-pietra" data-projeto="pietra" aria-labelledby="nome-pietra">
+              <p class="rotulo">03 / 03 · Beleza · extensão de cílios</p>
+              <h3 class="projeto__nome" id="nome-pietra">Pietra Garcia Studio</h3>
+              <p class="projeto__local">São José dos Campos · Zona Leste</p>
+              <p class="projeto__texto">Vitrine das técnicas de extensão de cílios, do efeito leve ao volume intenso. Fotos reais de resultados, orientações antes do atendimento, cuidados com a manutenção e agendamento pelo WhatsApp.</p>
+              <ul class="projeto__itens">
+                <li>Catálogo de técnicas com filtro por efeito</li>
+                <li>Comparação de resultados com fotos reais</li>
+                <li>Orientações antes do atendimento</li>
+                <li>Fotos atualizadas em nova versão</li>
+              </ul>
+              <dl class="ficha">
+                <div><dt>Paleta</dt><dd><span class="cores"><i style="--c:#542630"></i><i style="--c:#ac626f"></i><i style="--c:#f4d9db"></i><i style="--c:#fcf7f5"></i></span></dd></div>
+                <div><dt>Tipografia</dt><dd>Instrument Serif + DM Sans</dd></div>
+                <div><dt>Entrega</dt><dd>Nov. 2026 · fotos atualizadas</dd></div>
+              </dl>
+              <div class="projeto__acoes">
+                <a class="botao botao--tema" href="https://linkdomeusite-ship-it.github.io/Pietra-Garcia-Studio/" target="_blank" rel="noopener"><span class="rola"><span>Abrir o site</span></span><svg width="14" height="14" aria-hidden="true"><use href="#i-seta"/></svg></a>
+                <div class="qr">
+                  <img src="imagens/trabalhos/qr-pietra.svg" width="76" height="76" alt="QR code que abre o site da Pietra Garcia Studio" loading="lazy">
+                  <p>Aponte a câmera do celular<br><span>linkdomeusite-ship-it.github.io/<wbr>Pietra-Garcia-Studio</span></p>
+                </div>
+              </div>
+              <figure class="projeto__midia">
+                <div class="navegador"><div class="navegador__barra"><i></i><i></i><i></i></div><img src="imagens/trabalhos/pietra-capa.webp" width="960" height="600" alt="Página inicial do site da Pietra Garcia Studio no computador" loading="lazy"></div>
+                <div class="celular celular--mini"><div class="celular__tela"><img src="imagens/trabalhos/pietra-celular-capa.webp" width="480" height="1038" alt="Página inicial do site da Pietra Garcia Studio no celular" loading="lazy"></div></div>
+              </figure>
+            </article>
+          </div>
+
+          <!-- Palco fixo (computador): as telas rolam junto com a página -->
+          <div class="vitrine__palco" aria-hidden="true">
+            <div class="palco">
+              <div class="cena is-ativa" data-cena="sol">
+                <div class="navegador navegador--grande"><div class="navegador__barra"><i></i><i></i><i></i><span>linkdomeusite-ship-it.github.io/sol-producoes-aereas</span></div><div class="navegador__tela"><img class="rolante" src="imagens/trabalhos/sol-computador.webp" width="1200" height="3000" alt="" loading="lazy"></div></div>
+                <div class="celular celular--palco"><div class="celular__tela"><img class="rolante" src="imagens/trabalhos/sol-celular.webp" width="480" height="3938" alt="" loading="lazy"></div></div>
+              </div>
+              <div class="cena" data-cena="chacara">
+                <div class="navegador navegador--grande"><div class="navegador__barra"><i></i><i></i><i></i><span>linkdomeusite-ship-it.github.io/chacara-do-correia</span></div><div class="navegador__tela"><img class="rolante" src="imagens/trabalhos/chacara-computador.webp" width="1200" height="3000" alt="" loading="lazy"></div></div>
+                <div class="celular celular--palco"><div class="celular__tela"><img class="rolante" src="imagens/trabalhos/chacara-celular.webp" width="480" height="3938" alt="" loading="lazy"></div></div>
+              </div>
+              <div class="cena" data-cena="pietra">
+                <div class="navegador navegador--grande"><div class="navegador__barra"><i></i><i></i><i></i><span>linkdomeusite-ship-it.github.io/Pietra-Garcia-Studio</span></div><div class="navegador__tela"><img class="rolante" src="imagens/trabalhos/pietra-computador.webp" width="1200" height="3000" alt="" loading="lazy"></div></div>
+                <div class="celular celular--palco"><div class="celular__tela"><img class="rolante" src="imagens/trabalhos/pietra-celular.webp" width="480" height="3938" alt="" loading="lazy"></div></div>
+              </div>
+              <div class="palco__indice"><span class="palco__num" id="palco-num">01</span><span class="palco__trilho"><span id="palco-progresso"></span></span><span>03</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PAINEL DE PROJETOS (banco de dados) ============ -->
+    <section class="painel" id="painel" aria-labelledby="painel-titulo">
+      <div class="caixa">
+        <div class="painel__cabeca">
+          <div>
+            <p class="rotulo">Painel</p>
+            <h2 class="titulo titulo--m" id="painel-titulo">Todos os projetos <span class="tom">em um só lugar.</span></h2>
+          </div>
+          <p class="painel__intro">Segmento, região, formato e link de cada site entregue. A última linha é a do seu negócio.</p>
+        </div>
+
+        <div class="banco" data-brilho>
+          <div class="banco__topo">
+            <p class="banco__titulo">
+              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.3" d="M2.5 2.5h11v11h-11zM2.5 6h11M6 6v7.5"/></svg>
+              Projetos MLP Studio
+            </p>
+            <div class="banco__abas" role="tablist" aria-label="Modo de visualização">
+              <button class="banco__aba" type="button" role="tab" id="aba-tabela" aria-controls="vista-tabela" aria-selected="true">
+                <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M2 3.5h12M2 8h12M2 12.5h12"/></svg>Tabela
+              </button>
+              <button class="banco__aba" type="button" role="tab" id="aba-galeria" aria-controls="vista-galeria" aria-selected="false" tabindex="-1">
+                <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M2 2.5h5v5H2zM9 2.5h5v5H9zM2 9.5h5v5H2zM9 9.5h5v5H9z"/></svg>Galeria
+              </button>
+            </div>
+          </div>
+
+          <div class="banco__vista" id="vista-tabela" role="tabpanel" aria-labelledby="aba-tabela">
+            <div class="tabela-rolagem" tabindex="0" role="region" aria-label="Tabela de projetos. No celular, deslize para o lado.">
+              <table class="tabela">
+                <thead>
+                  <tr>
+                    <th scope="col"><span class="tabela__ico" aria-hidden="true">Aa</span>Projeto</th>
+                    <th scope="col">Segmento</th>
+                    <th scope="col">Região</th>
+                    <th scope="col">Formato</th>
+                    <th scope="col">Entrega</th>
+                    <th scope="col">Site</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row"><a class="pagina" href="#projeto-sol"><img src="imagens/clientes/sol-icone.webp" width="128" height="128" alt="" loading="lazy">Sol Produções Aéreas</a></th>
+                    <td><span class="etiqueta etiqueta--ambar">Drone e audiovisual</span></td>
+                    <td>Santos, São Paulo, São José dos Campos e Itariri</td>
+                    <td><span class="etiqueta">Landing page</span></td>
+                    <td>Dez. 2026 · versão 2</td>
+                    <td><a class="link-seta" href="https://linkdomeusite-ship-it.github.io/sol-producoes-aereas/" target="_blank" rel="noopener">Abrir<svg width="12" height="12" aria-hidden="true"><use href="#i-seta"/></svg><span class="visually-hidden"> o site da Sol Produções Aéreas (abre em nova aba)</span></a></td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><a class="pagina" href="#projeto-chacara"><img src="imagens/clientes/chacara-icone.webp" width="128" height="128" alt="" loading="lazy">Chácara do Correia</a></th>
+                    <td><span class="etiqueta etiqueta--verde">Lazer e eventos</span></td>
+                    <td>Bairro Olaria · Estrada do Jaguari</td>
+                    <td><span class="etiqueta">Landing page</span></td>
+                    <td>Nov. 2026 · com o campinho</td>
+                    <td><a class="link-seta" href="https://linkdomeusite-ship-it.github.io/chacara-do-correia/" target="_blank" rel="noopener">Abrir<svg width="12" height="12" aria-hidden="true"><use href="#i-seta"/></svg><span class="visually-hidden"> o site da Chácara do Correia (abre em nova aba)</span></a></td>
+                  </tr>
+                  <tr>
+                    <th scope="row"><a class="pagina" href="#projeto-pietra"><img src="imagens/clientes/pietra-icone.webp" width="128" height="128" alt="" loading="lazy">Pietra Garcia Studio</a></th>
+                    <td><span class="etiqueta etiqueta--rosa">Beleza e estética</span></td>
+                    <td>São José dos Campos · Zona Leste</td>
+                    <td><span class="etiqueta">Landing page</span></td>
+                    <td>Nov. 2026 · fotos atualizadas</td>
+                    <td><a class="link-seta" href="https://linkdomeusite-ship-it.github.io/Pietra-Garcia-Studio/" target="_blank" rel="noopener">Abrir<svg width="12" height="12" aria-hidden="true"><use href="#i-seta"/></svg><span class="visually-hidden"> o site da Pietra Garcia Studio (abre em nova aba)</span></a></td>
+                  </tr>
+                  <tr class="tabela__nova">
+                    <th scope="row"><a class="pagina pagina--nova" href="#orcamento"><span class="pagina__mais" aria-hidden="true">+</span>Seu negócio</a></th>
+                    <td><span class="etiqueta etiqueta--lilas">Qualquer segmento</span></td>
+                    <td>Qualquer cidade</td>
+                    <td><span class="etiqueta">Você escolhe</span></td>
+                    <td>Começa pelo orçamento</td>
+                    <td><a class="link-seta" href="#orcamento">Começar<svg width="12" height="12" aria-hidden="true"><use href="#i-direita"/></svg></a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="banco__vista trilho" id="vista-galeria" role="tabpanel" aria-labelledby="aba-galeria" hidden data-trilho>
+            <button class="trilho__seta trilho__seta--ant" type="button" aria-controls="galeria-lista" aria-label="Ver o projeto anterior" hidden><svg width="16" height="16" aria-hidden="true"><use href="#i-direita"/></svg></button>
+            <button class="trilho__seta trilho__seta--prox" type="button" aria-controls="galeria-lista" aria-label="Ver o próximo projeto" hidden><svg width="16" height="16" aria-hidden="true"><use href="#i-direita"/></svg></button>
+            <ul class="galeria" id="galeria-lista">
+              <li class="cartao">
+                <a href="https://linkdomeusite-ship-it.github.io/sol-producoes-aereas/" target="_blank" rel="noopener">
+                  <img src="imagens/trabalhos/sol-capa.webp" width="960" height="600" alt="" loading="lazy">
+                  <span class="cartao__nome"><img src="imagens/clientes/sol-icone.webp" width="128" height="128" alt="" loading="lazy">Sol Produções Aéreas<span class="visually-hidden"> (abre o site em nova aba)</span></span>
+                  <span class="cartao__tags"><span class="etiqueta etiqueta--ambar">Drone e audiovisual</span><span class="etiqueta">Versão 2</span></span>
+                </a>
+              </li>
+              <li class="cartao">
+                <a href="https://linkdomeusite-ship-it.github.io/chacara-do-correia/" target="_blank" rel="noopener">
+                  <img src="imagens/trabalhos/chacara-capa.webp" width="960" height="600" alt="" loading="lazy">
+                  <span class="cartao__nome"><img src="imagens/clientes/chacara-icone.webp" width="128" height="128" alt="" loading="lazy">Chácara do Correia<span class="visually-hidden"> (abre o site em nova aba)</span></span>
+                  <span class="cartao__tags"><span class="etiqueta etiqueta--verde">Lazer e eventos</span><span class="etiqueta">Landing page</span></span>
+                </a>
+              </li>
+              <li class="cartao">
+                <a href="https://linkdomeusite-ship-it.github.io/Pietra-Garcia-Studio/" target="_blank" rel="noopener">
+                  <img src="imagens/trabalhos/pietra-capa.webp" width="960" height="600" alt="" loading="lazy">
+                  <span class="cartao__nome"><img src="imagens/clientes/pietra-icone.webp" width="128" height="128" alt="" loading="lazy">Pietra Garcia Studio<span class="visually-hidden"> (abre o site em nova aba)</span></span>
+                  <span class="cartao__tags"><span class="etiqueta etiqueta--rosa">Beleza e estética</span><span class="etiqueta">Landing page</span></span>
+                </a>
+              </li>
+              <li class="cartao cartao--novo">
+                <a href="#orcamento">
+                  <span class="cartao__vazio" aria-hidden="true">+</span>
+                  <span class="cartao__nome">Seu negócio</span>
+                  <span class="cartao__tags"><span class="etiqueta etiqueta--lilas">Começa pelo orçamento</span></span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <p class="banco__rodape">3 projetos entregues · atualizado em dez. 2026</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVIÇOS ============ -->
+    <section class="servicos com-guias" id="servicos" aria-labelledby="servicos-titulo">
+      <div class="caixa">
+        <div class="servicos__cabeca">
+          <p class="rotulo">Serviços</p>
+          <h2 class="titulo" id="servicos-titulo">O que eu faço <span class="tom">e o que vem em todo site.</span></h2>
+        </div>
+        <ol class="lista-servicos">
+          <li class="servico servico--destaque">
+            <span class="servico__num">01</span>
+            <h3 class="servico__titulo">Landing page <span class="tom">que leva ao WhatsApp</span></h3>
+            <p class="servico__texto">Uma página só, organizada para o visitante entender o que você faz, ver o seu trabalho e chamar você. É o formato de todos os projetos do portfólio.</p>
+            <span class="servico__tag">Carro-chefe</span>
+          </li>
+          <li class="servico">
+            <span class="servico__num">02</span>
+            <h3 class="servico__titulo">Site institucional <span class="tom">com mais conteúdo</span></h3>
+            <p class="servico__texto">Para quem precisa apresentar mais serviços, a equipe ou a história do negócio, com navegação clara entre as partes.</p>
+          </li>
+          <li class="servico">
+            <span class="servico__num">03</span>
+            <h3 class="servico__titulo">Identidade no digital <span class="tom">com as suas cores</span></h3>
+            <p class="servico__texto">Paleta, fontes e detalhes tirados da sua marca, para o site parecer seu, e não um modelo comprado.</p>
+          </li>
+          <li class="servico">
+            <span class="servico__num">04</span>
+            <h3 class="servico__titulo">WhatsApp em todo canto <span class="tom">com mensagem pronta</span></h3>
+            <p class="servico__texto">Botões com o texto já escrito, formulário que vira conversa e botão flutuante sempre à mão.</p>
+          </li>
+          <li class="servico">
+            <span class="servico__num">05</span>
+            <h3 class="servico__titulo">Google e compartilhamento <span class="tom">com prévia bonita</span></h3>
+            <p class="servico__texto">Título, descrição e dados da sua cidade para a busca, e uma imagem de prévia quando o link é enviado no WhatsApp.</p>
+          </li>
+          <li class="servico">
+            <span class="servico__num">06</span>
+            <h3 class="servico__titulo">Publicação e novas versões <span class="tom">sem mensalidade de hospedagem</span></h3>
+            <p class="servico__texto">Publico no GitHub Pages, configuro o seu domínio se você tiver um e faço as próximas versões quando for hora de trocar fotos ou incluir novidades.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PROCESSO ============ -->
+    <section class="processo" id="processo" aria-labelledby="processo-titulo">
+      <div class="caixa">
+        <p class="rotulo">Como funciona</p>
+        <h2 class="titulo titulo--m" id="processo-titulo">Do formulário ao site no ar, <span class="tom">em cinco etapas.</span></h2>
+        <ol class="etapas" id="etapas">
+          <li class="etapa"><span class="etapa__num">01</span><h3>Briefing</h3><p>Você responde um formulário sobre o negócio, o seu público e o que espera do site.</p></li>
+          <li class="etapa"><span class="etapa__num">02</span><h3>Direção</h3><p>Eu proponho paleta, fontes e o mapa das seções. Só sigo depois do seu OK.</p></li>
+          <li class="etapa"><span class="etapa__num">03</span><h3>Construção</h3><p>Escrevo o código do zero, com as suas fotos e os seus textos.</p></li>
+          <li class="etapa"><span class="etapa__num">04</span><h3>Revisão</h3><p>Testo no celular, no tablet e no computador, e ajusto o que for preciso.</p></li>
+          <li class="etapa"><span class="etapa__num">05</span><h3>Entrega</h3><p>Você recebe o link de prévia, os arquivos e o site publicado.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="sobre" id="sobre" aria-labelledby="sobre-titulo">
+      <div class="caixa sobre__grade">
+        <figure class="sobre__foto">
+          <div class="sobre__moldura">
+            <img src="imagens/mariana-mlp-studio.webp" width="480" height="480" alt="Foto de Mariana, criadora da MLP Studio" loading="lazy">
+          </div>
+          <figcaption><span>Mariana</span> · criadora da MLP Studio</figcaption>
+        </figure>
+        <div class="sobre__texto">
+          <p class="rotulo">Sobre</p>
+          <h2 class="sobre__titulo" id="sobre-titulo">Prazer, eu sou a Mariana.</h2>
+          <p class="acende" id="acende">Acredito que um site precisa ter a cara de quem atende, e não de um modelo pronto. Por isso cada projeto da MLP Studio começa do zero.</p>
+          <p>Sou técnica em Informática formada pelo Senac São José dos Campos. Na MLP Studio eu junto design e programação: cuido do visual, escrevo o código e acompanho cada cliente do primeiro formulário até o site no ar.</p>
+          <p>Você conversa direto comigo, sem intermediários, e recebe um site com as suas fotos, as suas cores e o seu jeito de atender.</p>
+          <dl class="propriedades">
+            <div><dt>Formação</dt><dd>Técnico em Informática · Senac São José dos Campos · concluído</dd></div>
+            <div><dt>Atendimento</dt><dd>Online, para negócios de qualquer cidade</dd></div>
+            <div><dt>Ferramentas</dt><dd>HTML, CSS, JavaScript e Bootstrap</dd></div>
+            <div><dt>Publicação</dt><dd>GitHub Pages, com domínio próprio opcional</dd></div>
+            <div><dt>Contato</dt><dd><a href="https://wa.me/5512992294740?text=Ol%C3%A1%2C%20Mariana%21%20Vim%20pelo%20site%20da%20MLP%20Studio%20e%20quero%20conversar%20sobre%20um%20site." target="_blank" rel="noopener">(12) 99229-4740</a> · <a href="https://www.instagram.com/mlp.studioo/" target="_blank" rel="noopener">@mlp.studioo</a></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ORÇAMENTO EM 3 ETAPAS ============ -->
+    <section class="orcamento" id="orcamento" aria-labelledby="orcamento-titulo">
+      <div class="caixa orcamento__grade">
+        <div class="orcamento__intro">
+          <p class="rotulo">Orçamento</p>
+          <h2 class="titulo titulo--m" id="orcamento-titulo">Três perguntas <span class="tom">e o pedido chega pronto no meu WhatsApp.</span></h2>
+          <p>Toque nas opções. No fim, a mensagem abre no seu WhatsApp para você conferir e enviar.</p>
+        </div>
+
+        <form class="passos" id="passos" novalidate data-brilho aria-describedby="passos-aviso">
+          <div class="passos__topo">
+            <button class="passos__voltar" id="passos-voltar" type="button" aria-label="Voltar para a etapa anterior" hidden>
+              <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M13 8H3M7 4L3 8l4 4"/></svg>
+            </button>
+            <div class="passos__barra" id="passos-barra" role="progressbar" aria-label="Progresso do orçamento" aria-valuemin="1" aria-valuemax="3" aria-valuenow="1" aria-valuetext="Etapa 1 de 3"><span id="passos-preenchimento"></span></div>
+            <span class="passos__contagem" id="passos-contagem" aria-hidden="true">1 de 3</span>
+          </div>
+
+          <fieldset class="passo" data-passo="1">
+            <legend class="passo__pergunta">O que você precisa?</legend>
+            <div class="opcoes">
+              <label class="opcao"><input type="radio" name="servico" value="Landing page"><span class="opcao__ico" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="9" y="3" width="14" height="26" rx="3"/><path d="M13 9h6M13 13h6M13 22h6"/></svg></span><span class="opcao__titulo">Landing page</span><span class="opcao__desc">Uma página só, focada no WhatsApp</span></label>
+              <label class="opcao"><input type="radio" name="servico" value="Site institucional"><span class="opcao__ico" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="3" y="6" width="26" height="20" rx="2"/><path d="M3 11h26M8 16h7M8 20h5M19 16h5v5h-5z"/></svg></span><span class="opcao__titulo">Site institucional</span><span class="opcao__desc">Mais seções e conteúdo</span></label>
+              <label class="opcao"><input type="radio" name="servico" value="Ajustes em um site que já tenho"><span class="opcao__ico" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M6 26l3-1 14-14-2-2L7 23zM19 7l2-2 4 4-2 2"/><path d="M5 29h22"/></svg></span><span class="opcao__titulo">Ajustar meu site</span><span class="opcao__desc">Fotos, textos ou novas seções</span></label>
+              <label class="opcao"><input type="radio" name="servico" value="Ainda não sei, quero ajuda para escolher"><span class="opcao__ico" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="12"/><path d="M12.5 12.5a3.5 3.5 0 1 1 5 3.2c-1 .5-1.5 1.2-1.5 2.3v1"/><path d="M16 23v.5"/></svg></span><span class="opcao__titulo">Ainda não sei</span><span class="opcao__desc">Quero ajuda para escolher</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="passo" data-passo="2" hidden>
+            <legend class="passo__pergunta">Qual é o seu negócio?</legend>
+            <div class="opcoes opcoes--3">
+              <label class="opcao opcao--compacta"><input type="radio" name="segmento" value="Beleza e estética"><span class="opcao__titulo">Beleza e estética</span></label>
+              <label class="opcao opcao--compacta"><input type="radio" name="segmento" value="Gastronomia e eventos"><span class="opcao__titulo">Gastronomia e eventos</span></label>
+              <label class="opcao opcao--compacta"><input type="radio" name="segmento" value="Lazer e hospedagem"><span class="opcao__titulo">Lazer e hospedagem</span></label>
+              <label class="opcao opcao--compacta"><input type="radio" name="segmento" value="Imóveis e construção"><span class="opcao__titulo">Imóveis e construção</span></label>
+              <label class="opcao opcao--compacta"><input type="radio" name="segmento" value="Serviços e consultoria"><span class="opcao__titulo">Serviços e consultoria</span></label>
+              <label class="opcao opcao--compacta"><input type="radio" name="segmento" value="Outro"><span class="opcao__titulo">Outro</span></label>
+            </div>
+            <label class="campo" for="passo-negocio">Nome do negócio <span>(opcional)</span></label>
+            <input class="campo__entrada" id="passo-negocio" name="negocio" type="text" autocomplete="organization" placeholder="Ex.: Studio Bela Vista">
+          </fieldset>
+
+          <fieldset class="passo" data-passo="3" hidden>
+            <legend class="passo__pergunta">O que você já tem?</legend>
+            <p class="passo__dica">Pode marcar mais de uma opção.</p>
+            <div class="opcoes opcoes--3">
+              <label class="opcao opcao--compacta"><input type="checkbox" name="materiais" value="logo"><span class="opcao__titulo">Logo</span></label>
+              <label class="opcao opcao--compacta"><input type="checkbox" name="materiais" value="fotos do trabalho"><span class="opcao__titulo">Fotos do trabalho</span></label>
+              <label class="opcao opcao--compacta"><input type="checkbox" name="materiais" value="textos"><span class="opcao__titulo">Textos</span></label>
+              <label class="opcao opcao--compacta"><input type="checkbox" name="materiais" value="domínio próprio"><span class="opcao__titulo">Domínio próprio</span></label>
+              <label class="opcao opcao--compacta"><input type="checkbox" name="materiais" value="Instagram do negócio"><span class="opcao__titulo">Instagram</span></label>
+              <label class="opcao opcao--compacta"><input type="checkbox" name="materiais" value="nada disso ainda" data-exclusiva><span class="opcao__titulo">Nada disso ainda</span></label>
+            </div>
+            <div class="campos-duplos">
+              <div>
+                <label class="campo" for="passo-nome">Seu nome <span>(opcional)</span></label>
+                <input class="campo__entrada" id="passo-nome" name="nome" type="text" autocomplete="given-name" placeholder="Como posso te chamar?">
+              </div>
+              <div>
+                <label class="campo" for="passo-cidade">Cidade <span>(opcional)</span></label>
+                <input class="campo__entrada" id="passo-cidade" name="cidade" type="text" autocomplete="address-level2" placeholder="Onde fica o negócio?">
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="passo passo--fim" data-passo="4" hidden tabindex="-1" id="passo-fim">
+            <span class="passo__selo" aria-hidden="true"><svg width="30" height="30"><use href="#i-check"/></svg></span>
+            <p class="passo__pergunta">Mensagem pronta no WhatsApp.</p>
+            <p>Confira o texto e toque em enviar. Eu respondo por lá.</p>
+            <p class="passo__links"><a id="passos-link" href="https://wa.me/5512992294740" target="_blank" rel="noopener">O WhatsApp não abriu? Toque aqui</a> · <button type="button" class="passo__recomecar" id="passos-recomecar">Recomeçar</button></p>
+          </div>
+
+          <div class="passos__acoes">
+            <button class="botao-duo" id="passos-continuar" type="button" disabled>Continuar</button>
+          </div>
+          <p class="passos__aviso" id="passos-aviso">Privacidade: as respostas não ficam salvas e não vão para nenhum servidor. Elas só montam a mensagem que abre no seu WhatsApp.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ DÚVIDAS ============ -->
+    <section class="duvidas" id="duvidas" aria-labelledby="duvidas-titulo">
+      <div class="caixa duvidas__grade">
+        <div>
+          <p class="rotulo">Dúvidas</p>
+          <h2 class="titulo titulo--m" id="duvidas-titulo">Perguntas <span class="tom">frequentes.</span></h2>
+        </div>
+        <div class="accordion faq" id="faq">
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-1" aria-expanded="false" aria-controls="faq-1">Você atende negócios de qualquer cidade?</button></h3>
+            <div id="faq-1" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Sim. Todo o atendimento é online: o briefing é por formulário, a conversa é pelo WhatsApp e a entrega é por link. O portfólio já tem negócios do litoral e do interior de São Paulo.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-2" aria-expanded="false" aria-controls="faq-2">Vou pagar hospedagem todo mês?</button></h3>
+            <div id="faq-2" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Não pela hospedagem: os sites são publicados no GitHub Pages, que não cobra por sites como estes. Se você quiser um domínio próprio (por exemplo, seunegocio.com.br), ele é registrado e pago à parte no Registro.br, e eu faço a configuração.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-3" aria-expanded="false" aria-controls="faq-3">O que eu preciso enviar?</button></h3>
+            <div id="faq-3" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">As respostas do formulário, o seu WhatsApp, o logo (se tiver) e fotos reais do seu trabalho ou do seu espaço. Se faltar alguma foto, deixo o lugar marcado no site e combinamos o envio depois.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-4" aria-expanded="false" aria-controls="faq-4">Posso mudar fotos e textos depois?</button></h3>
+            <div id="faq-4" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Pode. Faço novas versões quando você precisar atualizar fotos, textos ou incluir algo novo, como a seção do campinho da Chácara do Correia e as fotos novas da Pietra Garcia Studio. Todo projeto também vem com um guia explicando onde fica cada coisa.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-5" aria-expanded="false" aria-controls="faq-5">Quanto custa um site?</button></h3>
+            <div id="faq-5" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Depende do formato e do que o site precisa ter. Responda as três perguntas do <a href="#orcamento">orçamento</a> e eu envio uma proposta pelo WhatsApp.</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CHAMADA FINAL ============ -->
+    <section class="final" aria-labelledby="final-titulo">
+      <div class="caixa final__grade">
+        <h2 class="titulo" id="final-titulo">Conte o que você precisa. <span class="tom">Eu respondo pelo WhatsApp.</span></h2>
+        <div class="final__acoes">
+          <a class="botao botao--claro" href="https://wa.me/5512992294740?text=Ol%C3%A1%2C%20Mariana%21%20Vim%20pelo%20site%20da%20MLP%20Studio%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg width="18" height="18" aria-hidden="true"><use href="#i-whatsapp"/></svg><span class="rola"><span>Chamar no WhatsApp</span></span></a>
+          <a class="botao botao--contorno" href="https://www.instagram.com/mlp.studioo/" target="_blank" rel="noopener"><svg width="16" height="16" aria-hidden="true"><use href="#i-instagram"/></svg><span class="rola"><span>Ver o Instagram</span></span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="caixa">
+      <div class="rodape__grade">
+        <div>
+          <p class="rodape__frase">Sites e landing pages sob medida, feitos do zero.</p>
+        </div>
+        <nav aria-label="Rodapé">
+          <p class="rodape__titulo">Navegação</p>
+          <ul>
+            <li><a href="#trabalhos">Trabalhos</a></li>
+            <li><a href="#painel">Painel de projetos</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#orcamento">Orçamento</a></li>
+          </ul>
+        </nav>
+        <div>
+          <p class="rodape__titulo">Contato</p>
+          <ul>
+            <li><a href="https://wa.me/5512992294740?text=Ol%C3%A1%2C%20Mariana%21%20Vim%20pelo%20site%20da%20MLP%20Studio%20e%20quero%20conversar%20sobre%20um%20site." target="_blank" rel="noopener">WhatsApp (12) 99229-4740</a></li>
+            <li><a href="https://www.instagram.com/mlp.studioo/" target="_blank" rel="noopener">Instagram @mlp.studioo</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="rodape__titulo">Formação</p>
+          <p>Técnico em Informática<br>Senac São José dos Campos</p>
+        </div>
+      </div>
+      <p class="rodape__marca" aria-hidden="true"><span class="marca__sel">mlp</span> studio</p>
+      <div class="rodape__base">
+        <span>© <span id="ano">2026</span> MLP Studio</span>
+        <a href="#inicio">Voltar ao topo ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <a class="flutuante" href="https://wa.me/5512992294740?text=Ol%C3%A1%2C%20Mariana%21%20Vim%20pelo%20site%20da%20MLP%20Studio%20e%20quero%20conversar%20sobre%20um%20site." target="_blank" rel="noopener" aria-label="Conversar com a MLP Studio no WhatsApp">
+    <svg width="22" height="22" aria-hidden="true"><use href="#i-whatsapp"/></svg><span>WhatsApp</span>
+  </a>
+
+  <script src="bootstrap/js/bootstrap.bundle.min.js" defer></script>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
