@@ -24,7 +24,7 @@ mlp-studio/
 ├── css/style.css              visual: cores, fontes, espaçamentos e animações
 ├── js/script.js               interações (menu, vitrine, painel, busca, orçamento)
 ├── imagens/
-│   ├── mariana-mlp-studio.webp      sua foto (recorte da foto da versão 8)
+│   ├── mlp-studio-marca.webp        imagem da seção Sobre (marca da MLP Studio, no lugar da foto)
 │   ├── trabalhos/                   capturas reais dos 3 sites + QR codes
 │   └── clientes/                    ícones dos clientes (usados nos atalhos do topo e no painel)
 ├── assets/
@@ -126,7 +126,7 @@ por (com o endereço real do site):
 - **Cores:** no começo do `css/style.css`, em `:root` (`--papel`, `--tinta`, `--ameixa`...). As cores de cada projeto na vitrine ficam em `.tema-sol`, `.tema-chacara` e `.tema-pietra`.
 - **Cantos e sombras:** também em `:root`: `--raio-cartao` (cartões), `--raio-imagem` (imagens dentro dos cartões) e as sombras `--sombra-...`.
 - **Medidas:** estão em `rem` (1rem = 16px; por exemplo, 1.5rem = 24px). Só as linhas finas de 1 ou 2 px ficam em `px`.
-- **Sua foto:** substitua `imagens/mariana-mlp-studio.webp` por outra imagem quadrada com o mesmo nome.
+- **Imagem da seção Sobre:** substitua `imagens/mlp-studio-marca.webp` por outra imagem quadrada com o mesmo nome. Se um dia quiser voltar a usar uma foto sua, é só trocar esse arquivo.
 - **Novo trabalho no portfólio:**
   1. Tire uma captura da página inteira no computador (largura 1440) e no celular (largura 390) e salve em `imagens/trabalhos/` como `NOME-computador.webp`, `NOME-celular.webp`, `NOME-capa.webp` e `NOME-celular-capa.webp`.
   2. Copie um bloco `<article class="projeto ...">` e uma `<div class="cena" ...>` no `index.html`, troque `data-projeto` / `data-cena` pelo novo nome e ajuste os textos.
