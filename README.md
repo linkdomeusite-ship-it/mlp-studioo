@@ -1,9 +1,13 @@
-# MLP Studio · site oficial (versão 10)
+# MLP Studio · site oficial (versão 11)
 
 Landing page da **MLP Studio**, que cria sites e landing pages sob medida e atende online, em qualquer cidade.
 Contato do site: WhatsApp (12) 99229-4740 · Instagram @mlp.studioo.
 
 A versão 9 foi refeita do zero, com uma direção visual diferente da versão 8. Ela manteve as informações sobre a Mariana e a foto aprovada, e a formação foi atualizada para **Técnico em Informática concluído no Senac São José dos Campos**.
+
+### O que mudou na versão 11
+
+- **Link da Sol Produções Aéreas:** o site da Sol agora está no repositório novo, `www.solproducoesaereas.com.br`. O botão "Abrir o site", o link da tabela, o cartão do topo, o endereço na barra do navegador e o QR code apontam para https://linkdomeusite-ship-it.github.io/www.solproducoesaereas.com.br/
 
 ### O que mudou na versão 10
 
@@ -151,7 +155,7 @@ HTML5 semântico, CSS3 com variáveis, JavaScript puro, Bootstrap 5.3 (menu do c
 
 | Projeto | Endereço usado no site |
 | --- | --- |
-| Sol Produções Aéreas | https://linkdomeusite-ship-it.github.io/sol-producoes-aereas/ |
+| Sol Produções Aéreas | https://linkdomeusite-ship-it.github.io/www.solproducoesaereas.com.br/ |
 | Chácara do Correia | https://linkdomeusite-ship-it.github.io/chacara-do-correia/ |
 | Pietra Garcia Studio | https://linkdomeusite-ship-it.github.io/Pietra-Garcia-Studio/ |
 
